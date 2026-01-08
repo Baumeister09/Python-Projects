@@ -128,7 +128,6 @@ Genren_Serien = {
   "Heist": Serie_Heist,
 }
 antwort = ""
-import random
 antwort = ""
 while antwort != "bye":
   antwort = input("Möchtest du einen Anime oder eine Serie schauen? Für Anime gebe Anime ein, für eine Serie gib Serie ein.: ")
